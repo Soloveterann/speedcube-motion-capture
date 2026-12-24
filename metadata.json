@@ -1,0 +1,6 @@
+{
+  "name": "Hand Motion Studio",
+  "description": "Browser-based 3D hand motion extraction from Rubik's cube finger-trick videos using MediaPipe and Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
